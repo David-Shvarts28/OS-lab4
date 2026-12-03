@@ -1,0 +1,7 @@
+build/
+cmake-build-*/
+.idea/
+*.o
+.DS_Store
+trace.txt
+summary.txt
