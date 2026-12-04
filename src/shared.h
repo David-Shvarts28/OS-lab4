@@ -23,3 +23,4 @@ shared_t *shared_open(const char *name, int *fd_out);
 void shared_close(shared_t *shm, int fd, size_t size, const char *unlink_name);
 
 #endif
+// mutex

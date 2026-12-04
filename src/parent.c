@@ -103,7 +103,7 @@ int main(void) {
         _exit(1);
     }
 
-    printf("[parent pid=%d] создан child pid=%d. Вводите числа, Ctrl+D — выход\n",
+    printf("[parent pid=%d] создан child pid=%d. Вводите числа, Ctrl+D - выход\n",
            getpid(), (int)pid);
 
     while (!stop && (n = getline(&line, &cap, stdin)) != -1) {
